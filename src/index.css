@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "flowbite/src/themes/default";
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-height: 100vh;
+  background-color: #111827; /* gray-900 */
+  color: #e5e7eb; /* gray-200 */
+  font-family: 'Inter', sans-serif;
+}
